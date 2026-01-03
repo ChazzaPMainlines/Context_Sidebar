@@ -1,0 +1,13 @@
+{
+    "manifest_version": 3,
+    "name": "Deal Context Sidebar",
+    "version": "1.0",
+    "description": "Deal context notes for the current domain.",
+    "permissions": [
+        "storage",
+        "activeTab"
+    ],
+    "action": {
+        "default_popup": "popup.html"
+    }
+}
